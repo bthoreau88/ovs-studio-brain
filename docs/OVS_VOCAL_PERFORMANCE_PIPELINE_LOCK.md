@@ -1,12 +1,13 @@
 # OVS Vocal Performance Pipeline Lock
 
-**Standard:** OVS-VOICE-G01 / V002
+**Standard:** OVS-VOICE-G01 / V003
 **Status:** Founder-authorized, locked production standard (2026-12-25).
+**Scope:** Mandatory studio-wide law for all OVS and LIKENESS : UNIVERSE projects, existing and future.
 **Initial application:** CLOSED CASKET: AN INSIDE JOKE, EP01 Scene 03 — Cage the Butterfly.
 
-## Vocal authority override — 2026-12-25
+## Canonical Brandon Thoreau vocal authority — founder law, 2026-12-25
 
-Thoreau must exclusively use the founder-designated ElevenLabs voice labeled **Scarface REAU** until further explicit founder instruction. This supersedes the previously designated Thoreau voice. The library label does not change character identity. Bukowski's existing voice remains unchanged. Resolve the replacement ID through private configuration `ELEVENLABS_THOREAU_VOICE_ID`; do not fall back to the previous voice or publish the ID. Hold generation until the private configuration is updated and verified.
+The founder-designated ElevenLabs professional voice clone of Brandon Thoreau is the sole authorized synthetic voice for Brandon Thoreau across all OVS and LIKENESS : UNIVERSE productions, including CLOSED CASKET. It supersedes all previous Thoreau voice IDs, including the Scarface REAU quick clone. No fallback, substitute, or new clone without explicit founder authorization. Bukowski's existing voice remains unchanged. Resolve the exact professional voice ID through private configuration `ELEVENLABS_THOREAU_VOICE_ID`. Hold affected generation until that configuration and authenticated access are verified. Never publish private voice IDs or credentials.
 
 ## Authority and order of operations
 
